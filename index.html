@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pravin K R — Computer Science Engineer</title>
+    <meta name="description"
+        content="Portfolio of Pravin K R, Computer Science Engineer specializing in Web Development, MERN Stack & Ethical Hacking.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background canvas: subtle matrix-style code rain, hero only -->
+    <canvas id="rain-canvas"></canvas>
+
+    <!-- Custom cursor dot -->
+    <div class="cursor-dot" id="cursorDot"></div>
+
+    <!-- ===== NAV : Editor Tab Bar ===== -->
+    <header class="tabbar" id="tabbar">
+        <div class="tabbar-inner">
+            <div class="win-dots" aria-hidden="true">
+                <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+            </div>
+            <nav class="tabs" id="tabs">
+                <a href="#home" class="tab active" data-tab="home"><span class="tab-icon">~</span>home.sh</a>
+                <a href="#about" class="tab" data-tab="about"><span class="tab-icon">#</span>about.md</a>
+                <a href="#skills" class="tab" data-tab="skills"><span class="tab-icon">{ }</span>skills.json</a>
+                <a href="#education" class="tab" data-tab="education"><span
+                        class="tab-icon">&lt;/&gt;</span>education.log</a>
+                <a href="#experience" class="tab" data-tab="experience"><span
+                        class="tab-icon">&gt;_</span>experience.log</a>
+                <a href="#projects" class="tab" data-tab="projects"><span class="tab-icon">*</span>projects/</a>
+                <a href="#contact" class="tab" data-tab="contact"><span class="tab-icon">@</span>contact.sh</a>
+            </nav>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== HERO ===== -->
+        <section class="hero" id="home">
+            <div class="hero-grid">
+                <div class="terminal-window hero-terminal reveal">
+                    <div class="term-titlebar">
+                        <div class="win-dots"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span
+                                class="dot dot-green"></span></div>
+                        <span class="term-path">guest@pravin-kr: ~</span>
+                    </div>
+                    <div class="term-body" id="termBody">
+                        <p class="term-line"><span class="prompt">guest@pravin-kr</span><span class="colon">:~$</span>
+                            <span id="typedCmd"></span><span class="cursor-blink" id="cmdCursor">▌</span>
+                        </p>
+                        <div id="typedOutput" class="term-output"></div>
+                    </div>
+                </div>
+
+                <div class="hero-side reveal">
+                    <div class="avatar-frame">
+                        <div class="avatar-ring"></div>
+                        <div class="avatar-glyph">
+                            <img src="Hero.JPEG" alt="Pravin K R  " class="avatar-img">
+                        </div>
+                        <span class="status-chip"><span class="status-dot"></span>Available for opportunities</span>
+                    </div>
+                    <div class="social-rail">
+                        <a href="mailto:krpravinpravin05@gmail.com" class="social-btn" aria-label="Email"
+                            title="Email">✉</a>
+                        <a href="https://linkedin.com/in/Pravin.k.r" target="_blank" rel="noopener" class="social-btn"
+                            aria-label="LinkedIn" title="LinkedIn">in</a>
+                        <a href="https://github.com/k.r.pravin" target="_blank" rel="noopener" class="social-btn"
+                            aria-label="GitHub" title="GitHub">GH</a>
+                        <a href="https://leetcode.com/K_R_Pravin" target="_blank" rel="noopener" class="social-btn"
+                            aria-label="LeetCode" title="LeetCode">LC</a>
+                        <a href="tel:+918884808893" class="social-btn" aria-label="Phone" title="Call">☎</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scroll-cue reveal">
+                <span>scroll</span>
+                <div class="scroll-line">
+                    <div class="scroll-dot"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT ===== -->
+        <section class="section" id="about">
+            <div class="section-head reveal">
+                <span class="section-tag">01 // about.md</span>
+                <h2 class="section-title">Career <span class="accent">Objective</span></h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="code-card reveal">
+                    <div class="code-card-bar"><span class="lang-pill">markdown</span></div>
+                    <pre
+                        class="code-lines"><code><span class="ln">1</span><span class="cm">/**</span>
+                                                                    <span class="ln">2</span><span class="cm"> * Objective statement</span>
+                                                                    <span class="ln">3</span><span class="cm"> */</span>
+                                                                    <span class="ln">4</span><span class="kw">const</span> <span class="var">goal</span> <span class="op">=</span> <span class="str">"Grow as a full-stack engineer,</span>
+                                                                    <span class="ln">5</span>  <span class="str">lead with purpose, and ship work</span>
+                                                                    <span class="ln">6</span>  <span class="str">that genuinely helps people."</span><span class="op">;</span></code></pre>
+                </div>
+
+                <div class="about-copy reveal">
+                    <p>To pursue a challenging career in a progressive organization that provides opportunities to apply
+                        my knowledge in <strong>web development</strong> and enhance my <strong>leadership
+                            abilities</strong>. I aim to contribute to organizational growth through hard work,
+                        determination, and continuous learning while developing my professional skills.</p>
+                    <div class="stat-row">
+                        <div class="stat-box"><span class="stat-num" data-count="7.68">0</span><span
+                                class="stat-label">CGPA / 10</span></div>
+                        <div class="stat-box"><span class="stat-num" data-count="2">0</span><span
+                                class="stat-label">Live Projects</span></div>
+                        <div class="stat-box"><span class="stat-num" data-count="2">0</span><span
+                                class="stat-label">Internships</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SKILLS ===== -->
+        <section class="section section-alt" id="skills">
+            <div class="section-head reveal">
+                <span class="section-tag">02 // skills.json</span>
+                <h2 class="section-title">Technical &amp; <span class="accent">Soft Skills</span></h2>
+            </div>
+
+            <div class="skills-grid">
+                <div class="panel reveal">
+                    <h3 class="panel-title"><span class="panel-dot dot-amber"></span>technical_skills</h3>
+                    <ul class="bar-list">
+                        <li><span class="bar-label">C Programming</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-fill="78"></div>
+                            </div>
+                        </li>
+                        <li><span class="bar-label">Java</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-fill="72"></div>
+                            </div>
+                        </li>
+                        <li><span class="bar-label">Python</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-fill="85"></div>
+                            </div>
+                        </li>
+                        <li><span class="bar-label">HTML &amp; CSS</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-fill="90"></div>
+                            </div>
+                        </li>
+                        <li><span class="bar-label">SQL</span>
+                            <div class="bar-track">
+                                <div class="bar-fill" data-fill="75"></div>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="panel reveal">
+                    <h3 class="panel-title"><span class="panel-dot dot-teal"></span>soft_skills</h3>
+                    <div class="pill-cloud">
+                        <span class="pill">Leadership</span>
+                        <span class="pill">Decision Making</span>
+                        <span class="pill">Communication</span>
+                        <span class="pill">Teamwork</span>
+                        <span class="pill">Multi-tasking</span>
+                        <span class="pill">Public Speaking</span>
+                    </div>
+                    <h3 class="panel-title panel-title-sp"><span class="panel-dot dot-green"></span>areas_of_interest
+                    </h3>
+                    <div class="pill-cloud">
+                        <span class="pill pill-outline"> Software Engineer</span>
+                        <span class="pill pill-outline">Web Development</span>
+                        <span class="pill pill-outline"> UI/UX Design</span>
+                        <span class="pill pill-outline"> AI APP Development</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== EDUCATION ===== -->
+        <section class="section" id="education">
+            <div class="section-head reveal">
+                <span class="section-tag">03 // education.log</span>
+                <h2 class="section-title">Education <span class="accent">Background</span></h2>
+            </div>
+
+            <div class="timeline">
+                <div class="tl-item reveal">
+                    <div class="tl-marker"></div>
+                    <div class="tl-card">
+                        <span class="tl-tag">In Progress</span>
+                        <h3>Bachelor of Engineering — Computer Science &amp; Engineering</h3>
+                        <p class="tl-org">Paavai Engineering College</p>
+                        <p class="tl-meta">Pursuing · CGPA 7.68</p>
+                    </div>
+                </div>
+                <div class="tl-item reveal">
+                    <div class="tl-marker"></div>
+                    <div class="tl-card">
+                        <span class="tl-tag tl-tag-done">2022</span>
+                        <h3>Higher Secondary Certificate (HSC)</h3>
+                        <p class="tl-org">Sree Vetri Vikas Matric Higher Secondary School</p>
+                        <p class="tl-meta">Completed with 84.5%</p>
+                    </div>
+                </div>
+                <div class="tl-item reveal">
+                    <div class="tl-marker"></div>
+                    <div class="tl-card">
+                        <span class="tl-tag tl-tag-done">2020</span>
+                        <h3>Secondary School Leaving Certificate (SSLC)</h3>
+                        <p class="tl-org">Sree Vetri Vikas Matric Higher Secondary School</p>
+                        <p class="tl-meta">Completed with 90.8%</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== EXPERIENCE / WORKSHOPS ===== -->
+        <section class="section section-alt" id="experience">
+            <div class="section-head reveal">
+                <span class="section-tag">04 // experience.log</span>
+                <h2 class="section-title">Workshops &amp; <span class="accent">Internships</span></h2>
+            </div>
+
+            <div class="exp-grid">
+                <div class="exp-card reveal">
+                    <div class="exp-card-head">
+                        <span class="exp-icon">◆</span>
+                        <div>
+                            <h3>Python Full Stack Development</h3>
+                            <p class="exp-org">Infoem Software Solutions</p>
+                        </div>
+                    </div>
+                    <p class="exp-date">18 June 2025 – 04 July 2025</p>
+                    <p class="exp-desc">Hands-on internship covering full-stack build workflows with Python,
+                        strengthening backend logic and end-to-end project delivery.</p>
+                </div>
+
+                <div class="exp-card reveal">
+                    <div class="exp-card-head">
+                        <span class="exp-icon">◆</span>
+                        <div>
+                            <h3>The Era of AI — Workshop</h3>
+                            <p class="exp-org">Paavai Engineering College</p>
+                        </div>
+                    </div>
+                    <p class="exp-date">28 May 2025</p>
+                    <p class="exp-desc">Explored practical applications of artificial intelligence and emerging tools
+                        shaping modern software development.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PROJECTS ===== -->
+        <section class="section" id="projects">
+            <div class="section-head reveal">
+                <span class="section-tag">05 // projects/</span>
+                <h2 class="section-title">Projects &amp; <span class="accent">Certifications</span></h2>
+            </div>
+
+            <div class="project-grid">
+                <article class="project-card reveal">
+                    <div class="project-card-top">
+                        <span class="folder-icon">📁</span>
+                        <span class="project-date">June 2025</span>
+                    </div>
+                    <h3>Voice Calculator</h3>
+                    <p>A web application that helps physically challenged users perform mathematical calculations using
+                        voice commands — built to make everyday computation more accessible.</p>
+                    <div class="tag-row">
+                        <span class="tag">Accessibility</span>
+                        <span class="tag">Web App</span>
+                        <span class="tag">JavaScript</span>
+                    </div>
+                </article>
+
+                <article class="project-card reveal">
+                    <div class="project-card-top">
+                        <span class="folder-icon">📁</span>
+                        <span class="project-date">24 July 2025</span>
+                    </div>
+                    <h3>AdHoc / VANET / MANET Network</h3>
+                    <p>Implementation of an AdHoc/VANET/MANET network with sensing devices for disaster management in
+                        disaster-prone areas — developed with Cosmogems Private Limited.</p>
+                    <div class="tag-row">
+                        <span class="tag">Networking</span>
+                        <span class="tag">IoT Sensors</span>
+                        <span class="tag">Disaster Mgmt</span>
+                    </div>
+                </article>
+            </div>
+
+            <div class="section-head reveal extra-head">
+                <span class="section-tag">06 // activities.log</span>
+                <h2 class="section-title">Extra-Curricular <span class="accent">Activities</span></h2>
+            </div>
+            <div class="chip-grid reveal">
+                <div class="chip-card"><span class="chip-emoji">🏐</span>Throwball — International Level</div>
+                <div class="chip-card"><span class="chip-emoji">🎤</span>Member, Speaker's Club — Public Speaking</div>
+                <div class="chip-card"><span class="chip-emoji">🎙️</span>Master of Ceremonies — Hosted College Events</div>
+                <div class="chip-card"><span class="chip-emoji">📖</span>Storytelling — Content Delivery</div>
+                <div class="chip-card"><span class="chip-emoji">🗣️</span>Effective Communication Skills</div>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT ===== -->
+        <section class="section section-alt" id="contact">
+            <div class="section-head reveal">
+                <span class="section-tag">07 // contact.sh</span>
+                <h2 class="section-title">Let's <span class="accent">Connect</span></h2>
+            </div>
+
+            <div class="contact-grid">
+                <div class="terminal-window reveal">
+                    <div class="term-titlebar">
+                        <div class="win-dots"><span class="dot dot-red"></span><span class="dot dot-yellow"></span><span
+                                class="dot dot-green"></span></div>
+                        <span class="term-path">contact.sh</span>
+                    </div>
+                    <div class="term-body">
+                        <p class="term-line"><span class="prompt">guest@pravin-kr</span><span class="colon">:~$</span>
+                            cat contact.sh</p>
+                        <p class="term-static-line">echo "Email: <a
+                                href="mailto:krpravinpravin05@gmail.com">krpravinpravin05@gmail.com</a>"</p>
+                        <p class="term-static-line">echo "Phone: <a href="tel:+918884808893">+91 88848 08893</a>"</p>
+                        <p class="term-static-line">echo "Base: Dharmapuri, Tamil Nadu, India"</p>
+                        <p class="term-static-line">echo "LinkedIn: @Pravin.k.r"</p>
+                        <p class="term-static-line">echo "GitHub: @k.r.pravin"</p>
+                        <p class="term-static-line">echo "LeetCode: @K_R_Pravin"</p>
+                        <p class="term-line"><span class="prompt">guest@pravin-kr</span><span class="colon">:~$</span>
+                            <span class="cursor-blink">▌</span>
+                        </p>
+                    </div>
+                </div>
+
+                <form class="contact-form reveal" id="contactForm">
+                    <div class="form-row">
+                        <label for="fname">Name</label>
+                        <input type="text" id="fname" name="fname" placeholder="Your name" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="femail">Email</label>
+                        <input type="email" id="femail" name="femail" placeholder="you@example.com" required>
+                    </div>
+                    <div class="form-row">
+                        <label for="fmsg">Message</label>
+                        <textarea id="fmsg" name="fmsg" rows="5"
+                            placeholder="Tell me about the opportunity or project..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <span>Send Message</span>
+                        <span class="btn-arrow">→</span>
+                    </button>
+                    <p class="form-note" id="formNote"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; <span id="year"></span> Pravin K R. Built with HTML, CSS &amp; JavaScript.</p>
+        <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
